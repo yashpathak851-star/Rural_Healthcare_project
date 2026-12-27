@@ -1,0 +1,35 @@
+# Environments & secrets (NEVER commit real credentials)
+.env
+backend/.env
+frontend/.env
+*.local
+
+# Python / Virtual environment
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Local SQLite Demo DB
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# Node / Frontend build
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+npm-debug.log*
+yarn-error.log*
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
